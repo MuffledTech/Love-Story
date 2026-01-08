@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love ❤️ | Christmas & New Year Special</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Snowfall Container -->
+    <div class="snowflakes" aria-hidden="true"></div>
+
+    <!-- Romantic Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">My Love ❤️</a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                <a href="#gallery" class="nav-link"><i class="fas fa-images"></i> Our Memories</a>
+                <a href="#heart-page" class="nav-link"><i class="fas fa-heart"></i> Special Heart</a>
+                <a href="#date" class="nav-link"><i class="fas fa-calendar-heart"></i> Date Night</a>
+            </div>
+            <button class="music-toggle">
+                <i class="fas fa-music"></i>
+                <span>Music: ON</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="home-container">
+                <div class="home-content">
+                    <h1 class="main-title">Merry Christmas & Happy New Year<span class="heart-beat">❤️</span></h1>
+                    <p class="subtitle">To the most amazing person in my life</p>
+
+                    <div class="greeting-card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <div class="card-content">
+                                    <i class="fas fa-gift gift-icon"></i>
+                                    <h2>For My Beautiful Girlfriend</h2>
+                                    <p>Tap to open your gift!</p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <div class="card-content">
+                                    <h2>My Dearest Love,</h2>
+                                    <p>This Christmas and New Year, I want you to know how incredibly grateful I am to
+                                        have you in my life. You are the greatest gift I've ever received.</p>
+                                    <p>Every moment with you is magical, and I can't wait to create more beautiful
+                                        memories together in the coming year.</p>
+                                    <p class="signature">Forever Yours,<br>Your Loving Boyfriend</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="navigation-buttons">
+                        <button class="nav-btn" id="viewMemoriesBtn">
+                            <i class="fas fa-images"></i>
+                            View Our Memories
+                        </button>
+                        <button class="nav-btn heart-btn" id="openHeartBtn">
+                            <i class="fas fa-heart"></i>
+                            Open Special Heart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Page -->
+        <!-- In your HTML, update the gallery section -->
+        <section id="gallery" class="page">
+            <div class="page-header">
+                <h1>Our Beautiful Memories</h1>
+                <p>Every moment with you is precious</p>
+            </div>
+            <div class="gallery-container">
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Images will be added by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Heart Page -->
+        <section id="heart-page" class="page">
+            <div class="heart-container">
+                <h1>Click the Heart</h1>
+                <p>For a special surprise</p>
+
+                <div class="heart-wrapper">
+                    <div class="heart" id="specialHeart">
+                        <div class="heart-inner">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="heart-glow"></div>
+                    </div>
+                </div>
+
+                <p class="instruction"><span style="color: rgb(211, 214, 216);">Click the heart to reveal my messages for you</span></p>
+            </div>
+        </section>
+
+        <!-- Date Proposal Page -->
+        <section id="date" class="page">
+            <div class="date-container">
+                <h1>Will You Go on a Date With Me?</h1>
+                <p class="date-subtitle">For our next special memory</p>
+
+                <div class="date-card">
+                    <div class="date-details">
+                        <div class="date-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <div>
+                                <h3>Date</h3>
+                                <p>Saturday, January 6th</p>
+                            </div>
+                        </div>
+                        <div class="date-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h3>Time</h3>
+                                <p>7:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="date-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Place</h3>
+                                <p>Your Favorite Restaurant</p>
+                            </div>
+                        </div>
+                        <div class="date-item">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <h3>Dress Code</h3>
+                                <p>Elegant & Beautiful (as always)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="date-question">
+                        <h2>So, what do you say?</h2>
+                        <div class="response-buttons">
+                            <button class="yes-btn" id="yesBtn">
+                                <i class="fas fa-heart"></i> YES! Absolutely!
+                            </button>
+                            <button class="maybe-btn" id="maybeBtn">
+                                <i class="fas fa-question"></i> Let me think...
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="countdown">
+                    <h3>Counting down to our date:</h3>
+                    <div class="countdown-timer">
+                        <div class="countdown-item">
+                            <span id="days">00</span>
+                            <small>Days</small>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="hours">00</span>
+                            <small>Hours</small>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="minutes">00</span>
+                            <small>Minutes</small>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="seconds">00</span>
+                            <small>Seconds</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Heart Messages Modal -->
+    <div class="modal-overlay" id="heartModal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+
+            <div class="heart-messages-container">
+                <h2 class="messages-title">My Messages for You ❤️</h2>
+                <p class="messages-subtitle">Swipe or use arrows to see my feelings for you</p>
+
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <!-- Messages will be inserted by JavaScript -->
+                    </div>
+
+                    <button class="carousel-nav prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-nav next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <div class="carousel-dots">
+                        <!-- Dots will be inserted by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Persuasion Modal -->
+    <div class="modal-overlay" id="persuasionModal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+
+            <div class="persuasion-container">
+                <h2>Pretty Please? 🥺</h2>
+                <div class="persuasion-gif">
+                    <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" alt="Cute Labubu">
+                </div>
+                <p class="persuasion-message">I promise I'll make it the most magical date ever! ✨</p>
+                <div class="persuasion-buttons">
+                    <button class="yes-btn" id="persuasionYesBtn">
+                        <i class="fas fa-heart"></i> Okay, YES!
+                    </button>
+                    <button class="maybe-btn" id="stillThinkingBtn">
+                        <i class="fas fa-question"></i> Still thinking...
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container"></div>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+// Create slides
+    messages.forEach((message, index) => {
+        const slide = document.createElement('div');
+        slide.className = 'carousel-slide';
+        slide.dataset.slideIndex = index;
+        slide.innerHTML = `
+            //<img src="${message.gif}" alt="Labubu" class="labubu-gif" 
+                 onerror="this.onerror=null; this.src='data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"${message.bg.replace('#', '%23')}\"/><text x=\"50\" y=\"60\" font-size=\"30\" fill=\"white\" text-anchor=\"middle\">
+                 </text></svg>
+            <div class="slide-content">
+                <h3>${message.title}</h3>
+                <p>${message.message}</p>
+            </div>
+            <div class="slide-number">${message.id}/${messages.length}</div>
+        `;
+        track.appendChild(slide);
+
+        // Create dot
+        const dot = document.createElement('button');
+        dot.className = `carousel-dot ${index === 0 ? 'active' : ''}`;
+        dot.dataset.slide = index;
+        dotsContainer.appendChild(dot);
+    });
+
+
+in this part when i remove the follwoing:
+ //<img src="${message.gif}" alt="Labubu" class="labubu-gif" 
+                 onerror="this.onerror=null; this.src='data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"45\" fill=\"${message.bg.replace('#', '%23')}\"/><text x=\"50\" y=\"60\" font-size=\"30\" fill=\"white\" text-anchor=\"middle\">
+                 </text></svg>
+
+
+the slides become exactly what i need, but there is no gif.
+
+After removing this, the slides become much more aligned, and the circular border was also great, but just no gif.
+
+Can you help me?
